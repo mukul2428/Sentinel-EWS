@@ -6,6 +6,7 @@ Sentinel EWS is an early warning system that identifies borrowers likely to beco
 
 test database fix
 test api endpoint fix
+test ui fixes
 
 **Stack:** Angular 21 (frontend) · Node.js/Express (backend) · LLM API (AI insights)
 
