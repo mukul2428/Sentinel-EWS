@@ -4,6 +4,10 @@
 
 Sentinel EWS is an early warning system that identifies borrowers likely to become delinquent within the next 30 days. It combines repayment history, cash-flow behavior, and account signals to generate risk scores — and uses AI to derive all analyst-facing insights: top risk signals, recommended actions, and flagged indicators.
 
+test database fix
+test api endpoint fix
+test ui fixes
+
 **Stack:** Angular 21 (frontend) · Node.js/Express (backend) · LLM API (AI insights)
 
 **AI design principle:** Rule-based scoring is used only for internal risk categorization. All signals, actions, and explanations shown in the UI are generated on-demand by the LLM from raw borrower data — never from hardcoded labels.
